@@ -8,6 +8,7 @@ A behavior-first reference for RxJS 7.8.2, built around the Reactive Mental Mode
 
 - [Operator documentation template](templates/operator.md)
 - [Reference page: withLatestFrom](operators/withLatestFrom.md)
+- [Advanced operator documentation roadmap (AD-01–AD-20)](ROADMAP.md)
 
 ## The documentation standard
 
